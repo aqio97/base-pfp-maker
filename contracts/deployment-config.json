@@ -1,0 +1,19 @@
+{
+  "collection": "Base PFP Studio",
+  "symbol": "BPFPS",
+  "network": "Base Mainnet",
+  "chainId": 8453,
+  "mintPriceETH": "0.0005",
+  "mintPriceWei": "500000000000000",
+  "constructor": {
+    "recipient_": "0x7540ad9Fd0DA5Cd85702fc2D6635e830A2984E37",
+    "maxSupply_": 10000
+  },
+  "contractAddress": "0x78A29E1437d7CB2c99B2D8027E8F986075942d0b",
+  "deploymentStatus": "deployed",
+  "recipientChecksumValid": true,
+  "recipientOwnershipVerified": false,
+  "walletSecurityReviewComplete": false,
+  "transactionHash": "0x96f1745b37afb01796056e0f702e7acfd91375f604fea71012afb290e963b1fe",
+  "blockNumber": 75591232
+}
